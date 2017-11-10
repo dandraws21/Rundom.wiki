@@ -2,7 +2,7 @@
 
 The character is the core of the game style. A STICKMAN!
 
-When you start, you control a Samurai, so all the game happens in a environment based in the Japanes culture.
+When you start, you control a Samurai, all the game happens in a environment based in the Japanes culture.
 
 ![](https://github.com/dandraws21/Rundom/blob/master/WikiResources/Rundom_CharDesign.png)
 
