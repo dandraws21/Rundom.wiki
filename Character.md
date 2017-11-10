@@ -8,4 +8,4 @@ When you start, you control a Samurai, all the game happens in a environment bas
 
 But you can unlock new characters reaching new high-scores or completing achievements.
 
-A new character SKIN imply a new game Experience!
+A new character SKIN implies a new game Experience!
