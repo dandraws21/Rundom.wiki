@@ -1,3 +1,4 @@
+# **CONTROLS**
 ## Controls for keyboard
 
 * W or ↑ to **Jump**
