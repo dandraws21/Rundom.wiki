@@ -1,1 +1,1 @@
-.
+![](https://github.com/dandraws21/Rundom/blob/master/WikiResources/Rundom_CharDesign.png)
