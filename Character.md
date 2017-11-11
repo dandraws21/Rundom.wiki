@@ -1,4 +1,6 @@
-* The character is the core of the game style. A STICKMAN!
+* The character is the core of the game style. A STICKMAN! 
+
+![](https://github.com/dandraws21/Rundom/blob/master/WikiResources/Rundom_CharBase.png)
 
 * When you start, you control a Samurai, all the game happens in a environment based in the Japanese culture.
 
