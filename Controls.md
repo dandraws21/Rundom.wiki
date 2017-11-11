@@ -1,3 +1,7 @@
+## Camera
+
+Static Camera - Side Scroller
+
 ## Controls for keyboard
 
 * W or ↑ to **Jump**
