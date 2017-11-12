@@ -4,6 +4,8 @@
 
 * When you start, you control a Samurai, all the game happens in a environment based in the Japanese culture.
 
+## SAMURAI Designs
+
 ![](https://github.com/dandraws21/Rundom/blob/master/WikiResources/Rundom_CharDesign.png)
 
 * You can unlock new characters reaching new high-scores or completing achievements.
