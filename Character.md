@@ -11,3 +11,5 @@
 * You can unlock new characters reaching new high-scores or completing achievements.
 
 * A new character SKIN implies a new game Experience!
+
+## SKINS
