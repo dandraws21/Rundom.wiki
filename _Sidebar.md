@@ -1,4 +1,4 @@
-### [Rundom WIKI](https://github.com/dandraws21/Rundom/wiki/Rundom Wiki)
+### [Rundom WIKI](https://github.com/dandraws21/Rundom/wiki/RundomWIKI)
 ## Game Mechanincs
 * [Controls](https://github.com/dandraws21/Rundom/wiki/Controls)
 * [Menus](https://github.com/dandraws21/Rundom/wiki/Menus)
