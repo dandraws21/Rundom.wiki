@@ -6,4 +6,6 @@
 * [Hazards](https://github.com/dandraws21/Rundom/wiki/Hazards)
 ## Environment
 * [Character](https://github.com/dandraws21/Rundom/wiki/Character)
+* [Skins](https://github.com/dandraws21/Rundom/wiki/Skins)
+* [Enemies](https://github.com/dandraws21/Rundom/wiki/Enemies)
 * [Enemies](https://github.com/dandraws21/Rundom/wiki/Enemies)
