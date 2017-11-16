@@ -1,6 +1,4 @@
-## SKINS
-
-Skins Types
+Skin Types
 
 ## SKIN LVLs
 
