@@ -3,7 +3,6 @@
 **Jump** - Jump any obstacle and hazard in the road. 
 
 **Slide** - Slide to advance faster and avoid upper hazards. 
--------------------------------------------------------------------------------------------------------------------------
 
 **Attack** - Attack to stop projectiles, destroy obstacles or kill enemies.
 (Only if NO Jump or Slide)
