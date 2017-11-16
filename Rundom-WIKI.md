@@ -1,4 +1,4 @@
-# **Welcome to the Rundom WIKI!**
+![alt text](/WikiResources/RundomBanner.png)
 
 Its a Infinite Runner. No STOP! 
 
