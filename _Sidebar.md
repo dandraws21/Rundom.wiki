@@ -7,5 +7,5 @@
 ## Environment
 * [Character](https://github.com/dandraws21/Rundom/wiki/Character)
 * [Skins](https://github.com/dandraws21/Rundom/wiki/Skins)
-* [Enemies](https://github.com/dandraws21/Rundom/wiki/Enemies)
+* [Pets](https://github.com/dandraws21/Rundom/wiki/Pets)
 * [Enemies](https://github.com/dandraws21/Rundom/wiki/Enemies)
