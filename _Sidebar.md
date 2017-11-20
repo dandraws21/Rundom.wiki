@@ -8,6 +8,7 @@
 ## Environment
 * [Hazards](https://github.com/dandraws21/Rundom/wiki/Hazards)
 * [Orbs](https://github.com/dandraws21/Rundom/wiki/Orbs)
+* [Events](https://github.com/dandraws21/Rundom/wiki/Events)
 * [Enemies](https://github.com/dandraws21/Rundom/wiki/Enemies)
   * [Bosses](https://github.com/dandraws21/Rundom/wiki/Bosses)
 
