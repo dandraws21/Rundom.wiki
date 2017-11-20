@@ -10,4 +10,4 @@
 
 ## Static Hazards
 
-* Fire, Spikes, Liquids
+* Fire, Spikes, Liquids, Gases, Enemies.
