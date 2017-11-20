@@ -8,4 +8,4 @@
 
 * Front Enemies - Advance in front of you shooting and attacking you.
 
-* BackGround Enemies - Fly and Jumps in the BG attacking you.
+* Background Enemies - Fly and Jumps in the BG attacking you.
