@@ -1,6 +1,7 @@
 ### [Rundom](https://github.com/dandraws21/Rundom/wiki/Rundom)
 ## Game Mechanincs
 * [Controls](https://github.com/dandraws21/Rundom/wiki/Controls)
+* [Resources](https://github.com/dandraws21/Rundom/wiki/Resources)
 * [Menus](https://github.com/dandraws21/Rundom/wiki/Menus)
 * [Orbs](https://github.com/dandraws21/Rundom/wiki/Orbs)
 * [Hazards](https://github.com/dandraws21/Rundom/wiki/Hazards)
@@ -9,3 +10,4 @@
 * [Skins](https://github.com/dandraws21/Rundom/wiki/Skins)
 * [Pets](https://github.com/dandraws21/Rundom/wiki/Pets)
 * [Enemies](https://github.com/dandraws21/Rundom/wiki/Enemies)
+  * [Bosses](https://github.com/dandraws21/Rundom/wiki/Bosses)
