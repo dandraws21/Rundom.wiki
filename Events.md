@@ -1,4 +1,4 @@
-Appears in the BackGround and you need to click on them to adquire.
+Appears in the Background and you need to click on them to adquire.
 
 ## Bonifications
 
