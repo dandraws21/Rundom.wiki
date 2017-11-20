@@ -1,6 +1,6 @@
 * Every SKIN unlocks news pets that you can obtain or purchase. 
 
-* Each pet grants an habilitie.
+* Each pet grants an ability.
   - More coins. (Multiplier)
   - Shooter. (Kill enemies)
   - Healer or Protector. (Grants defense)
