@@ -11,13 +11,13 @@
 
 Static Camera - Side Scroller
 
-## Controls for keyboard
+## Keyboard controls
 
 * W or ↑ to **Jump**
 * S or ↓ to **Slide**
 * Space to **Attack**
 
-## Controls for Android/IOS
+## Android/IOS controls
 
 * Slide up to **Jump**
 * Slide down to **Slide**
