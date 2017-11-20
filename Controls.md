@@ -1,3 +1,4 @@
+![](https://github.com/dandraws21/Rundom/blob/master/WikiResources/RunAnimation_Info.gif)
 ## Mechanics
 
 **Jump** - Jump any obstacle and hazard in the road. 
