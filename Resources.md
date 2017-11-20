@@ -2,7 +2,7 @@ The unique resources in the game is Score and Coins.
 
 ## Score
 
-* Each skin own his score and high_score.
+* Each skin own his score and high score.
 
 * Is the resource to LvL-Up your Skins.
 
