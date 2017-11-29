@@ -6,6 +6,7 @@
 * [Menus](https://github.com/dandraws21/Rundom/wiki/Menus)
 
 ## Environment
+* [Maps](https://github.com/dandraws21/Rundom/wiki/Maps)
 * [Hazards](https://github.com/dandraws21/Rundom/wiki/Hazards)
 * [Orbs](https://github.com/dandraws21/Rundom/wiki/Orbs)
 * [Events](https://github.com/dandraws21/Rundom/wiki/Events)
