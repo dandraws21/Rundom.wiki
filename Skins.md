@@ -18,13 +18,17 @@ But you can obtain new skins:
 ## Starter Skin - SAMURAI
 
 LVL.1 - Avoid ground hazards (+ speed)
+
 LVL.2 - Avoid enemies (+)
+
 LVL.3 - Avoid enemie attacks (+)
 
 ## Need to Unlock - DEMON
 
 LVL.1 - Higher jumps (+ speed)
+
 LVL.2 - Double Jump - 2nd click (+)
+
 LVL.3 - Power Fall - 3rd click (+)
 
 ## Need to Buy - ROBOT
@@ -32,5 +36,7 @@ LVL.3 - Power Fall - 3rd click (+)
 * SHIELD - Protects 1 hit.
 
 LVL.1 - Temporal shield (low time)
+
 LVL.2 - Increase shield time.
+
 LVL.3 - Undefined shield time.
