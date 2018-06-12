@@ -4,10 +4,13 @@ The unique resources in the game is Score and Coins.
 
 * Each skin own his score and high score.
 
-* Is the resource to LvL-Up your Skins.
+* Is the resource to Upgrade your Skins.
 
-* Obtain when you do an action.
-(meters, jump, kill, defend, dash, etc)
+* Obtain by distance and getting coins:
+- Bronze - 10
+- Silver - 20
+- Gold - 50
+
 
 ## Coins 
 
