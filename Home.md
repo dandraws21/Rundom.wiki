@@ -1,4 +1,4 @@
-![](https://github.com/dandraws21/Rundom/blob/master/WikiResources/RundomBanner.png)
+![](https://github.com/dandraws21/Rundom/blob/master/WikiResources/wiki/RundomLogo.png)
 
 Its a Infinite Runner. No STOP! 
 
