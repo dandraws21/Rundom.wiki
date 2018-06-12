@@ -4,6 +4,7 @@
 * [Controls](https://github.com/dandraws21/Rundom/wiki/Controls)
 * [Resources](https://github.com/dandraws21/Rundom/wiki/Resources)
 * [Menus](https://github.com/dandraws21/Rundom/wiki/Menus)
+* [Mockups](https://github.com/dandraws21/Rundom/wiki/Mockups)
 
 ## Environment
 * [Maps](https://github.com/dandraws21/Rundom/wiki/Maps)
